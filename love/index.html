@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد ميلاد ست الكل 🎉</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:15px 10px;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(135deg,#140824,#3b185f,#9c1f63);color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;text-align:center;overflow-x:hidden}.box{background:rgba(255,255,255,.11);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:22px 18px;max-width:550px;width:100%;box-shadow:0 15px 40px rgba(0,0,0,.45);margin-bottom:18px;position:relative}h1,h2{color:#ffd700;margin-top:0;text-shadow:0 2px 10px rgba(255,215,0,.3)}.timer{display:flex;justify-content:center;gap:8px;margin:18px 0;direction:ltr}.t{background:rgba(0,0,0,.45);border:1px solid #ffd700;border-radius:14px;padding:10px 6px;min-width:62px}.t span{display:block;font-size:1.7rem;font-weight:700;color:#ffd700}.btn{background:linear-gradient(45deg,#ff416c,#ff4b2b);border:none;color:#fff;padding:12px 24px;font-size:1.05rem;font-weight:700;border-radius:50px;cursor:pointer;margin:6px;box-shadow:0 6px 18px rgba(255,65,108,.4);transition:.2s}.btn:active{transform:scale(.94)}.mbtn{background:linear-gradient(45deg,#f7971e,#ffd200);color:#1a0b2e}.wbtn{background:linear-gradient(45deg,#11998e,#38ef7d);color:#0b2418}.candles{display:flex;justify-content:center;gap:22px;margin:15px 0;font-size:3rem}.candle{cursor:pointer;transition:.3s;user-select:none}.candle:hover{transform:scale(1.15)}.gift{font-size:4.5rem;cursor:pointer;display:inline-block;animation:b 1.4s infinite;user-select:none}@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}.shake{animation:sh .4s!important}#rev{display:none;background:rgba(255,215,0,.2);border:2px dashed #ffd700;border-radius:14px;padding:14px;margin-top:12px;line-height:1.6}.cp{background:rgba(0,0,0,.35);border:2px dashed #ff80ab;border-radius:12px;padding:14px;margin-top:10px;cursor:pointer;transition:.3s}.ok{background:rgba(46,125,50,.55);border:1px solid #81c784;padding:10px;border-radius:10px;margin-top:8px;text-align:right}input,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;font-family:Tahoma;margin-top:8px}.cm{background:rgba(255,255,255,.14);border-right:4px solid #ffd700;padding:10px 14px;border-radius:10px;margin-top:10px;text-align:right}.cf{position:fixed;top:-20px;z-index:9999;pointer-events:none;border-radius:3px;animation:f linear forwards}@keyframes f{0%{transform:translate(0,0) rotate(0deg);opacity:1}50%{transform:translate(var(--sx),50vh) rotate(360deg)}100%{transform:translate(calc(var(--sx)*-1),105vh) rotate(720deg);opacity:0}}
+</style>
+</head>
+<body>
+
+<div class="box">
+<button class="btn mbtn" onclick="playSong()">🎵 تشغيل لحن عيد الميلاد</button>
+<div id="cd"><h1>مفاجأة لأغلى إنسانة ✨</h1><p>العد التنازلي ليوم 9 ديسمبر (عيد ميلاد ست الكل) 🎉❤️</p>
+<div class="timer"><div class="t"><span id="d">00</span>يوم</div><div class="t"><span id="h">00</span>ساعة</div><div class="t"><span id="m">00</span>دقيقة</div><div class="t"><span id="s">00</span>ثانية</div></div></div>
+<div id="cel" style="display:none"><h1>كل عام وأنتِ بألف خير يا أمي! 🎂❤️</h1><p>وجودك بحياتنا هو العيد الحقيقي، الله يديمك فوق راسنا بصحة وسعادة! 🌹</p></div>
+<button class="btn" onclick="love()">اضغطي هنا يا أمي ❤️</button><div id="msg" style="color:#ffe082;font-weight:700;min-height:24px;margin-top:6px"></div>
+</div>
+
+<div class="box">
+<h2>انفخي على الشموع وتمني أمنية 🎂</h2>
+<p id="chint">اضغطي على كل شمعة لإطفائها!</p>
+<div class="candles">
+<span class="candle" onclick="blow(this)">🕯️</span>
+<span class="candle" onclick="blow(this)">🕯️</span>
+<span class="candle" onclick="blow(this)">🕯️</span>
+</div>
+<div id="wish" style="color:#ffd700;font-weight:700"></div>
+</div>
+
+<div class="box">
+<h2>صندوق المفاجأة السري 🔒</h2><p id="gh">مقفول حالياً.. يفتح فقط لما يخلص المؤقت!</p>
+<div class="gift" id="gi" onclick="gift()">🎁🔒</div><div id="lm" style="color:#ffab91;font-weight:700"></div>
+<div id="rev"><strong>مفاجأة! 🎉</strong><br>جهزتلك بوكس سناكس ونسكافيه وبسكوت على ذوقك.. صحة وهنا يا أحلى أم! ☕🍫</div>
+</div>
+
+<div class="box">
+<h2>عجلة الحظ لأمي 🎡</h2>
+<p>جربي حظك واكسبي جائزة إضافية فورية:</p>
+<button class="btn mbtn" onclick="spin()">🎯 لفي العجلة الآن!</button>
+<div id="prize" style="font-size:1.15rem;color:#81c784;font-weight:700;margin-top:10px"></div>
+</div>
+
+<div class="box">
+<h2>كوبونات دلع متجددة 🎟️</h2><p id="cs">اضغطي على أي كوبون لاختياره وسيظهر كوبون جديد مكانه!</p>
+<div id="cc">
+<div class="cp" onclick="pick(this)">فنجان قهوة أو نسكافيه من إيدي ☕</div>
+<div class="cp" onclick="pick(this)">استراحة ملكية لمدة ساعة 👑</div>
+<div class="cp" onclick="pick(this)">طلب خاص ينفذ فوراً ❤️</div>
+</div><div id="cl"></div>
+</div>
+
+<div class="box">
+<h2>اكتبوا كلمة حلوة لأمي 💌</h2>
+<input id="sn" placeholder="اكتب اسمك (مثلاً: علاء)"><textarea id="sm" rows="2" placeholder="اكتب تهنئتك لأمي..."></textarea>
+<button class="btn" onclick="post()">نشر التهنئة ✨</button>
+<div id="clist"><div class="cm"><strong style="color:#ffd700">علاء ❤️</strong><div>كل سنة وأنتِ طيبة يا أغلى أم في الدنيا!</div></div></div>
+<hr style="border-color:rgba(255,255,255,.2);margin:18px 0">
+<button class="btn wbtn" onclick="shareWA()">📲 مشاركة الموقع مع صديقاتي</button>
+</div>
+
+<script>
+let un=false,ci=0,blown=0;
+const tx=new Array("أنتِ أحلى أم في الكون! ❤️","ضحكتك بتسوى الدنيا 🌸","الله يطول بعمرك يا ست الكل 👑","وجودك بالبيت هو البركة 🏡✨");
+const ex=new Array("إعفاء من الجلي اليوم 🍽️✨","سهرة شاي ومكسرات على ذوقك 🫖🥜","تحضير ساندويش من إيدي 🥪❤️","مساج مريح للأكتاف 💆‍♀️🌸","اختيار فيلم السهرة 🎬🍿");
+const pz=new Array("🏆 فزتِ بـ: كاسة نسكافيه مخصوصة مع بسكوت!","🏆 فزتِ بـ: مساج 10 دقائق للأكتاف!","🏆 فزتِ بـ: بوسة كبيرة وأحلى دعوة من القلب!","🏆 فزتِ بـ: إعفاء من أي طلب اليوم!");
+function cf(){for(let i=0;i<50;i++){let p=document.createElement('div');p.className='cf';p.style.left=Math.random()*100+'vw';let sz=(Math.random()*7+6)+'px';p.style.width=sz;p.style.height=sz;p.style.background=['#ffd700','#ff416c','#00e676','#29b6f6','#ff80ab'][i%5];p.style.setProperty('--sx',(Math.random()*120-60)+'px');let dur=Math.random()*1.8+1.6,del=Math.random()*0.6;p.style.animationDuration=dur+'s';p.style.animationDelay=del+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),(dur+del)*1000)}}
+const tg=new Date("December 9, 2026 00:00:00").getTime();
+setInterval(()=>{let n=Date.now(),r=tg-n;if(r<=0){un=true;document.getElementById("cd").style.display="none";document.getElementById("cel").style.display="block";document.getElementById("gi").innerText="🎁";document.getElementById("gh").innerText="اضغطي على الصندوق لفتح هديتك 🎉";return}document.getElementById("d").innerText=String(Math.floor(r/864e5)).padStart(2,'0');document.getElementById("h").innerText=String(Math.floor(r%864e5/36e5)).padStart(2,'0');document.getElementById("m").innerText=String(Math.floor(r%36e5/6e4)).padStart(2,'0');document.getElementById("s").innerText=String(Math.floor(r%6e4/1e3)).padStart(2,'0')},1e3);
+function love(){cf();document.getElementById("msg").innerText=tx[ci];ci=(ci+1)%tx.length}
+function blow(el){if(el.innerText==="🕯️"){el.innerText="💨";blown++;cf();if(blown===3){document.getElementById("wish").innerText="✨ يا رب تتحقق كل أمنياتك يا ست الكل! 🎉";cf()}}}
+function gift(){if(!un){let g=document.getElementById("gi");g.classList.remove("shake");void g.offsetWidth;g.classList.add("shake");document.getElementById("lm").innerText="⏳ الصندوق مقفول حتى يوم 9 ديسمبر 🎁";return}document.getElementById("gi").innerText="🎊";document.getElementById("rev").style.display="block";cf()}
+function spin(){let p=document.getElementById("prize");p.innerText="⏳ جاري السحب...";setTimeout(()=>{p.innerText=pz[Math.floor(Math.random()*pz.length)];cf()},800)}
+function pick(e){let d=document.createElement("div");d.className="ok";d.innerHTML="✅ <strong>تم اختيار:</strong> "+e.innerText;document.getElementById("cl").appendChild(d);cf();if(ex.length>0){e.innerText=ex.shift()}else{e.remove();if(!document.getElementById("cc").children.length)document.getElementById("cs").innerText="🎉 اخترتِ كل الكوبونات! صوّري الشاشة لعلاء"}}
+function post(){let n=document.getElementById("sn").value.trim(),m=document.getElementById("sm").value.trim();if(!n||!m)return;let d=document.createElement("div");d.className="cm";d.innerHTML="<strong style='color:#ffd700'>"+n+" 🌹</strong><div>"+m+"</div>";document.getElementById("clist").appendChild(d);document.getElementById("sn").value="";document.getElementById("sm").value="";cf()}
+function shareWA(){window.open("https://whatsapp.com"+encodeURIComponent("شوفوا الموقع الحلو اللي عمللي ياه ابني علاء لعيد ميلادي 🎉❤️: "+window.location.href))}
+function playSong(){let ctx=new(window.AudioContext||window.webkitAudioContext)(),notes=[[261.6,.3],[261.6,.3],[293.6,.6],[261.6,.6],[349.2,.6],[329.6,1],[261.6,.3],[261.6,.3],[293.6,.6],[261.6,.6],[392,.6],[349.2,1]],t=ctx.currentTime;notes.forEach(n=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type="triangle";o.frequency.value=n[0];g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+n[1]);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+n[1]);t+=n[1]+.05});cf()}
+</script>
+</body>
+</html>
